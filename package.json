@@ -87,6 +87,9 @@
   "overrides": {
     "isows@1.0.3": {
       "ws": "8.13.0"
+    },
+    "react-scripts": {
+      "fork-ts-checker-webpack-plugin": "^7.3.0"
     }
   }
 }
